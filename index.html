@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact and Social Bar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header class="top-bar">
+        <div class="container-fluid">
+            <div class="d-flex flex-wrap justify-content-between align-items-center">
+
+                <div class="contact-info d-flex flex-wrap">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:1234567891230" class="me-2">(123) 456-789-1230</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@codeskillib.com">info@codeskillib.com</a>
+                    </div>
+                </div>
+
+                <div class="social-icons d-flex flex-wrap justify-content-end">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg bg-white main-navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-dark fs-3" href="#"><img src="img/logo.png" alt=""></a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#">
+                            Rooms
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Rooms</a></li>
+                            <li><a class="dropdown-item" href="#">Single Rooms</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About Us</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#">
+                            Blog
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Blog</a></li>
+                            <li><a class="dropdown-item" href="#">Single Blog</a></li>
+                            
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item d-flex justify-content-between align-items-center" href="#">
+                                    Drop Down <i class="fas fa-chevron-right"></i>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Drop Item 1</a></li>
+                                    <li><a class="dropdown-item" href="#">Drop Item 2</a></li>
+                                    <li><a class="dropdown-item" href="#">Drop Item 3</a></li>
+                                    <li><a class="dropdown-item" href="#">Drop Item 4</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center ms-lg-3">
+                    <a href="#" class="nav-icon-link me-3" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                    </a>
+                    <a href="#" class="btn btn-primary main-nav-btn rounded-pill px-4 py-2">BOOK NOW</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-bg-slider"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content container">
+            <p class="hero-subtitle">HOTEL & RESORT</p>
+            <h1 class="hero-title">Welcome To Roberto</h1>
+            <a href="#" class="btn hero-btn">Discover Now</a>
+        </div>
+    </section>
+
+    <section class="booking-card-container">
+        <div class="container">
+            <div class="booking-card">
+                <form class="row g-3 align-items-end justify-content-center">
+                    
+                    <div class="col-6 col-md-2 col-lg-auto">
+                        <label for="checkIn" class="form-label">Check In</label>
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="checkIn" placeholder="mm/dd/yyyy">
+                            <span class="input-group-text"><i class="fas fa-calendar-alt"></i></span>
+                        </div>
+                    </div>
+                    
+                    <div class="col-6 col-md-2 col-lg-auto">
+                        <label for="checkOut" class="form-label">Check Out</label>
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="checkOut" placeholder="mm/dd/yyyy">
+                            <span class="input-group-text"><i class="fas fa-calendar-alt"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-2 col-lg-auto">
+                        <label for="roomCount" class="form-label">Room</label>
+                        <select id="roomCount" class="form-select">
+                            <option selected>01</option>
+                            <option>02</option>
+                            <option>03</option>
+                            <option>04</option>
+                            <option>05</option>
+                            <option>06</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-2 col-lg-auto">
+                        <label for="adultCount" class="form-label">Adult</label>
+                        <select id="adultCount" class="form-select">
+                            <option selected>01</option>
+                            <option>02</option>
+                            <option>03</option>
+                            <option>04</option>
+                            <option>05</option>
+                            <option>06</option>
+                        </select>
+                    </div>
+                    
+                    <div class="col-md-2 col-lg-auto">
+                        <label for="childrenCount" class="form-label">Children</label>
+                        <select id="childrenCount" class="form-select">
+                            <option selected>0</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5</option>
+                            <option>6</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12 col-md-2 col-lg-auto">
+                        <button type="submit" class="btn btn-check-availability">Check Availability</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <div class="container my-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+            <p class="text-uppercase" style="color: #007bff; font-weight: 600;">About Us</p>
+            <h1 class="display-4 fw-bold mb-4">Welcome To<br>Roberto Hotel Luxury</h1>
+            
+            <p class="lead text-secondary mb-5">
+                With over 340 hotels worldwide, NH Hotel Group offers a wide variety of hotels catering for a perfect stay no matter where your destination.
+            </p>
+
+            <p class="fw-bold mb-0">Manager: <span style="color: #007bff;"><img src="img/signature.png" alt=""></span></p>
+            <p class="signature mt-3" style="font-size: 3rem; font-family: cursive; color: #ced4da;"></p>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="row g-3">
+                <div class="col-12 image-zoom-container">
+                    <div class="image-wrapper zoom-effect">
+                        <img src="img/15.jpg" class="img-fluid rounded shadow-sm" alt="Hotel View 1">
+                    </div>
+                </div>
+                <div class="col-sm-6 image-zoom-container">
+                    <div class="image-wrapper zoom-effect">
+                        <img src="img/14.jpg" class="img-fluid rounded shadow-sm" alt="Hotel View 2">
+                    </div>
+                </div>
+                <div class="col-sm-6 image-zoom-container">
+                    <div class="image-wrapper zoom-effect">
+                        <img src="img/13.jpg" class="img-fluid rounded shadow-sm" alt="Hotel View 3">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container py-5">
+    <div class="row justify-content-center g-3">
+        
+        <div class="col-6 col-md-2">
+            <div class="service-card p-4 text-center">
+                <img src="img/icon-1.png" alt="">
+                <p class="service-text mt-3 mb-0">Transportion</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-2">
+            <div class="service-card p-4 text-center">
+                <img src="img/icon-2.png" alt="">
+                <p class="service-text mt-3 mb-0">Reiseservice</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-2">
+            <div class="service-card p-4 text-center">
+                  <img src="img/icon-3.png" alt="">
+                <p class="service-text mt-3 mb-0">Spa Relaxtion</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-2">
+            <div class="service-card p-4 text-center active-card">
+                  <img src="img/icon-4.png" alt="">
+                <p class="service-text mt-3 mb-0 active-text">Restaurant</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-2">
+            <div class="service-card p-4 text-center">
+                 <img src="img/icon-1.png" alt=""> 
+                <p class="service-text mt-3 mb-0">Bar & Drink</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+ <div class="container">
+        <div class="card-container row g-0">
+            <div class="col-md-6">
+                <img src="img/16.jpg" alt="Premium King Room" class="card-img">
+            </div>
+            <div class="col-md-6 card-content d-flex flex-column justify-content-center">
+                <h3 class="card-title">Premium King Room</h3>
+                <p class="card-price">400$ / day</p>
+                <ul class="card-features">
+                    <li>Size : 30 ft</li>
+                    <li>Capacity : Max person 5</li>
+                    <li>Bed : King Beds</li>
+                    <li>Services : WiFi, Television, Bathroom</li>
+                </ul>
+                <button class="btn btn-view-details">View Details</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="testimonial-card bg-white rounded-xl mx-auto w-full">
+        <div class="p-8 md:p-12">
+            
+            <div class="mb-8">
+                <p class="text-sm font-semibold text-teal-600 uppercase tracking-widest">Testimonials</p>
+                <h1 class="text-4xl font-extrabold text-gray-800 mt-1">Our Guests Love Us</h1>
+            </div>
+            
+            <input class="sr-only" type="radio" name="testimonial-slide" id="slide1" checked>
+            <input class="sr-only" type="radio" name="testimonial-slide" id="slide2">
+            <input class="sr-only" type="radio" name="testimonial-slide" id="slide3">
+
+            <div class="testimonial-viewport relative overflow-hidden min-h-[450px] md:min-h-[350px]">
+                
+                <div id="slide-content-1" class="testimonial-slide-item">
+                    <div class="md:w-5/12 w-full flex justify-center items-center">
+                        <img src="img/10.jpg" alt="Jane Doe Testimonial" class="w-full h-auto object-cover rounded-xl shadow-lg aspect-square">
+                    </div>
+                    
+                    <div class="md:w-7/12 w-full flex flex-col justify-center">
+                        <p class="text-xl text-gray-700 leading-relaxed mb-6 font-medium">
+                            "Working with this team was a game-changer. Their attention to detail and creative solutions transformed our entire project. Highly recommend their services and professionalism!"
+                        </p>
+                        <div class="text-yellow-400 text-2xl mb-4">
+                            ⭐⭐⭐⭐⭐
+                        </div>
+                        <div class="text-gray-900">
+                            <p class="font-bold text-lg">Jane Doe</p>
+                            <p class="text-sm text-gray-500">CTO, Tech Solutions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="slide-content-2" class="testimonial-slide-item">
+                    <div class="md:w-5/12 w-full flex justify-center items-center">
+                        <img src="img/11.jpg" alt="Robert Brown Testimonial" class="w-full h-auto object-cover rounded-xl shadow-lg aspect-square">
+                    </div>
+                    
+                    <div class="md:w-7/12 w-full flex flex-col justify-center">
+                        <p class="text-xl text-gray-700 leading-relaxed mb-6 font-medium">
+                            "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Labore sequi laboriosam fugit suscipit aspernatur, minima minus voluptatum, id ab atque similique ex earum. Magni."
+                        </p>
+                        <div class="text-yellow-400 text-2xl mb-4">
+                            ⭐⭐⭐⭐⭐
+                        </div>
+                        <div class="text-gray-900">
+                            <p class="font-bold text-lg">Robert Brown</p>
+                            <p class="text-sm text-gray-500">CEO, Deercreative</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="slide-content-3" class="testimonial-slide-item">
+                    <div class="md:w-5/12 w-full flex justify-center items-center">
+                        <img src="img/10.jpg" alt="Alex Smith Testimonial" class="w-full h-auto object-cover rounded-xl shadow-lg aspect-square">
+                    </div>
+                    
+                    <div class="md:w-7/12 w-full flex flex-col justify-center">
+                        <p class="text-xl text-gray-700 leading-relaxed mb-6 font-medium">
+                            "A truly exceptional experience from start to finish. The results exceeded all expectations. We look forward to future collaborations and further project successes!"
+                        </p>
+                        <div class="text-yellow-400 text-2xl mb-4">
+                            ⭐⭐⭐⭐
+                        </div>
+                        <div class="text-gray-900">
+                            <p class="font-bold text-lg">Alex Smith</p>
+                            <p class="text-sm text-gray-500">Founder, Innovate Co.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="dots-container flex justify-start pt-8 space-x-3">
+                <label for="slide1" id="dot-label-1" class="dot-label rounded-full bg-indigo-400 opacity-40 hover:opacity-100"></label>
+                <label for="slide2" id="dot-label-2" class="dot-label rounded-full bg-green-400 opacity-40 hover:opacity-100"></label>
+                <label for="slide3" id="dot-label-3" class="dot-label rounded-full bg-blue-400 opacity-40 hover:opacity-100"></label>
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class="main-grid grid gap-4 mx-auto max-w-7xl">
+
+        <div class="grid-item item-1 bg-gray-200 aspect-square md:aspect-auto rounded-lg overflow-hidden">
+            <div class="full-height-img-container">
+                <img src="img/8.jpg"alt="Person floating on water">
+                
+                <div class="bottom-overlay">
+                    <span class="text-sm font-light uppercase">Entertainment</span>
+                    <span class="text-xl font-bold">Racing Bike</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid-item item-2 bg-gray-200 aspect-square md:aspect-auto rounded-lg overflow-hidden">
+            <div class="full-height-img-container">
+                <img src="img/7.jpg"alt="Person in an infinity pool looking at the view">
+                
+                <div class="bottom-overlay">
+                    <span class="text-sm font-light uppercase">Entertainment</span>
+                    <span class="text-xl font-bold">Racing Bike</span>
+                </div>
+            </div>
+        </div>
+
+       <div class="grid-item item-2 bg-gray-200 aspect-square md:aspect-auto rounded-lg overflow-hidden">
+            <div class="full-height-img-container">
+                <img src="img/6.jpg"alt="Person in an infinity pool looking at the view">
+                
+                <div class="bottom-overlay">
+                    <span class="text-sm font-light uppercase">Entertainment</span>
+                    <span class="text-xl font-bold">Racing Bike</span>
+                </div>
+            </div>
+        </div>
+
+            <div class="bg-teal-green rounded-b-lg flex flex-col justify-between h-full">
+                
+                <div class="p-6 pb-2">
+                    <span class="text-sm font-light uppercase text-white/80">Entertainment</span>
+                    <h2 class="text-2xl font-bold text-white mb-2">Racing Bike</h2>
+                    <p class="text-sm text-white/90">
+                        I focus a lot on helping the first time or inexperienced traveler head out prepared and confident...
+                    </p>
+                </div>
+                
+                
+            </div>
+            
+        </div>
+        
+    </div>
+
+
+        <div class="container">
+        <h2 class="text-center my-4">Latest News & Event</h2>
+        <div class="card-container">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card card-custom">
+                        <img src="img/2.jpg" class="card-img-top" alt="Learn How To Motivate Yourself">
+                        <div class="card-body">
+                            <p class="date-label">JAN 02, 2019</p>
+                            <p class="event-label">EVENT</p>
+                            <h5 class="card-title">Learn How To Motivate Yourself</h5>
+                            <p class="card-text">How many free autoresponders have you tried? And how many emails did you get through using them?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-custom">
+                        <img src="img/3.jpg" class="card-img-top" alt="What If I Let You Run The Hubble">
+                        <div class="card-body">
+                            <p class="date-label">JAN 02, 2019</p>
+                            <p class="event-label">EVENT</p>
+                            <h5 class="card-title">What If I Let You Run The Hubble</h5>
+                            <p class="card-text">My point here is that if you have no clue for the answers above you probably are not operating a followup.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-custom">
+                        <img src="img/4.jpg" class="card-img-top" alt="Six Pack Abs The Big Picture">
+                        <div class="card-body">
+                            <p class="date-label">JAN 02, 2019</p>
+                            <p class="event-label">EVENT</p>
+                            <h5 class="card-title">Six Pack Abs The Big Picture</h5>
+                            <p class="card-text">Some good steps to take to ensure you are getting what you need out of a autoresponder include...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <div class="container-fluid">
+        <div class="contact-banner">
+            <div>
+                <h2 class="contact-text">Contact us now!</h2>
+                <p class="contact-subtext">Contact (+12) 345-678-9999 to book directly or for advice</p>
+            </div>
+            <button class="btn btn-contact">Contact Now</button>
+        </div>
+    </div>
+
+     <div class="container">
+        <div class="logo-banner">
+            <div class="logo-item">
+                <img src="img/p1.png" alt="Real Estate">
+               
+            </div>
+            <div class="logo-item highlight">
+                <img src="img/p2.png" alt="Home Life">
+               
+            </div>
+            <div class="logo-item">
+                <img src="img/p3.png" alt="Kingfat">
+               
+            </div>
+            <div class="logo-item">
+                <img src="img/p4.png" alt="Real Starts">
+               
+            </div>
+            <div class="logo-item">
+                <img src="img/p5.png" alt="Searching">
+                
+            </div>
+        </div>
+    </div>
+
+     <footer class="footer">
+        <div class="footer-section">
+            <h4><img src="img/logo2.png" alt=""></h4>
+            <p>+12 345-678-9999</p>
+            <p>info.colorlib@gmail.com</p>
+            <p>856 Cordia Extension Apt. 356, Deangeloburgh, South Africa</p>
+        </div>
+        <div class="footer-section">
+            <h4>Our Blog</h4>
+            <ul>
+                <li><a href="#">Freelance Design Tricks How</a></li>
+                <li><a href="#">Free Advertising For Your Online</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Links</h4>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Our Room</a></li>
+                <li><a href="#">Career</a></li>
+                <li><a href="#">FAQs</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Subscribe Newsletter</h4>
+            <p>Subscribe our newsletter gor get notification about new updates.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email...">
+                <button type="submit"><i class="bi bi-send"></i></button>
+            </form>
+        </div>
+         <div class="footer-bottom">
+        <p>Copyright ©2025 All rights reserved | This template is made with <a href="#">♥</a> by Ali Ahmed</p>
+    </div>
+    </footer>
+
+
+
+   
+    <script src="https://cdn.tailwindcss.com"></script>
+</body>
+</html>
